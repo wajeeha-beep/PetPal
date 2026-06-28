@@ -1,0 +1,11 @@
+ALTER TABLE OWNER ADD CONSTRAINT fk_owner_user
+    FOREIGN KEY (user_id) REFERENCES "USER"(user_id);
+
+ALTER TABLE SITTER ADD CONSTRAINT fk_sitter_user
+    FOREIGN KEY (user_id) REFERENCES "USER"(user_id);
+
+ALTER TABLE ADMIN ADD CONSTRAINT fk_admin_user
+    FOREIGN KEY (user_id) REFERENCES "USER"(user_id);
+
+ALTER TABLE AVAILABILITY ADD CONSTRAINT fk_avail_sitter
+    FOREIGN KEY (sitter_id) REFERENCES "USER"(user_id);
